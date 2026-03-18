@@ -1,0 +1,28 @@
+{
+  "preview": [
+    {
+      "views": [
+        {
+          "id": "codesandbox.browser"
+        },
+        {
+          "id": "codesandbox.terminal"
+        },
+        {
+          "id": "codesandbox.console"
+        },
+        {
+          "id": "codesandbox.problems"
+        }
+      ]
+    },
+    {
+      "views": [
+        {
+          "id": "codesandbox.editor"
+        }
+      ],
+      "open": true
+    }
+  ]
+}
